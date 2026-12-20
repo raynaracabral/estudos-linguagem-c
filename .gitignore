@@ -1,0 +1,10 @@
+# Arquivos compilados
+*.o
+*.out
+*.exe
+
+# Diretorio de executaveis
+bin/
+
+# Configuracoes locais do VS Code
+.vscode/
